@@ -30,7 +30,7 @@ class AppstackReactNativeModuleImpl(
 
     companion object {
         const val NAME = "AppstackReactNative"
-        private const val WRAPPER_VERSION = "react-native-3.6.1"
+        private const val WRAPPER_VERSION = "react-native-3.7.0"
     }
 
     // setProxyUrl + configureWrapper are gated behind @RequiresOptIn(InternalAppstackApi).
