@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- **Android:** Support for Google App campaigns.
+
+### Changed
+
+- **Android:** `appstack_match_status` is `matched`, not `organic`, for installs attributed without an Appstack link, such as a Google ad or a Meta install referrer.
+- **Android:** Updated the native Android SDK to `1.13.0`. No JavaScript API change is required.
+
 ## [3.7.0] - 2026-12-03
 
 ### Added
