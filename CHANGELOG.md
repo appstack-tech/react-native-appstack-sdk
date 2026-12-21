@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [3.8.1] - 2026-12-21
+
+### Changed
+
+- **Android:** `configure()` does less work on the main thread at app launch.
+- **Android:** Updated the native Android SDK to `1.13.1`. No JavaScript API change is required.
+
+### Fixed
+
+- **Android:** Fixed ANRs caused by reading the Play Store install referrer on the main thread.
+
 ## [3.8.0] - 2026-12-15
 
 ### Added
